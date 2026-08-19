@@ -2,7 +2,8 @@ statsmodels
 streamlit
 pandas
 numpy
-matplotlib.pyplot 
+matplotlib
+plotly
 seaborn
 scikit-learn
 yfinance
